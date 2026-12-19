@@ -77,9 +77,9 @@ if uploaded_file is not None:
                 colors = {0: (255, 60, 60), 1: (0, 200, 100)}
             else:
                 names = {
-                    0: "Cluster 1 (Gelap)",
+                    0: "Cluster 1 (Kurang bagus)",
                     1: "Cluster 2 (Sedang)",
-                    2: "Cluster 3 (Terang)"
+                    2: "Cluster 3 (Bagus)"
                 }
                 colors = {0: (255, 60, 60), 1: (255, 190, 0), 2: (0, 200, 100)}
 
